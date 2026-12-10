@@ -36,7 +36,7 @@ spec:
               cpu: "100m"
       containers:
         - name: bankapp
-          image: mdbari786/ai-bankapp-eks:1c7cb0e
+          image: mdbari786/ai-bankapp-eks:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
